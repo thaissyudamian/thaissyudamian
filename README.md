@@ -30,8 +30,8 @@ Construo aplicações web de ponta a ponta, do front em **React/TypeScript** ao 
 | 🍔 **e-food** | App de delivery de restaurantes | React · TypeScript · Redux | [ver no ar](https://e-food-five-kohl.vercel.app) |
 | 📇 **Lista de Contatos** | CRUD com gerenciamento de estado | React · Redux | [ver no ar](https://lista-de-contados-react-redux.vercel.app) |
 | ⚖️ **Calculadora de IMC** | Une nutrição e código | React | [ver no ar](https://calculadora-imc-react-td.vercel.app) |
-| 🔎 **Buscador de Perfis** | Consumo da API do GitHub | JavaScript | [ver no ar](https://github-perfil-td.vercel.app) |
 | 🍿 **Clone Disney+** | Landing page de assinatura, responsiva | React · JavaScript · CSS3 | [ver no ar](https://clone-disney-plus-qjud.vercel.app) |
+| 🍫 **Chocolattha** | Loja virtual de doceria, layout responsivo | HTML5 · CSS3 · JavaScript | [ver no ar](https://tdloja-virtual-chocolattha-css-responsivo.vercel.app) |
 
 ---
 
