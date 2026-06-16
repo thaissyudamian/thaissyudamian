@@ -1,16 +1,45 @@
-## Hi there 👋
+# Olá, eu sou a Thaíssy 👋
 
-<!--
-**thaissyudamian/thaissyudamian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Desenvolvedora Full-Stack | React · TypeScript · JavaScript · Python · Django
 
-Here are some ideas to get you started:
+Construo aplicações web de ponta a ponta, do front em **React/TypeScript** ao back em **Python/Django**. Antes da tecnologia, atuei quase 10 anos como **nutricionista de produção** (SESI, SESC, Marfrig) e na área financeira — bagagem que me deu visão de processos, atenção a detalhes e foco em resultado, que hoje aplico no desenvolvimento de software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💼 Disponível para novas oportunidades · 📍 Araraquara/SP (remoto)
+
+---
+
+### 🛠️ Tecnologias
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-69D3A7?style=flat-square&logo=cypress&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+### 🚀 Projetos em destaque
+
+| Projeto | O que é | Stack | Demo |
+|--------|---------|-------|------|
+| 🍔 **e-food** | App de delivery de restaurantes | React · TypeScript · Redux | [ver no ar](https://e-food-five-kohl.vercel.app) |
+| 📇 **Lista de Contatos** | CRUD com gerenciamento de estado | React · Redux | [ver no ar](https://lista-de-contados-react-redux.vercel.app) |
+| ⚖️ **Calculadora de IMC** | Une nutrição e código | React | [ver no ar](https://calculadora-imc-react-td.vercel.app) |
+| 🔎 **Buscador de Perfis** | Consumo da API do GitHub | JavaScript | [ver no ar](https://github-perfil-td.vercel.app) |
+
+---
+
+### 📊 GitHub
+
+![Stats](https://github-readme-stats.vercel.app/api?username=thaissyudamian&show_icons=true&hide_border=true&count_private=true)
+
+### 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thaissyudamian/)
+&nbsp;✉️ thaissyudamian@gmail.com
+
