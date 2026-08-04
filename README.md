@@ -27,6 +27,7 @@ Construo aplicações web de ponta a ponta, do front em **React/TypeScript** ao 
 
 | Projeto | O que é | Stack | Demo |
 |--------|---------|-------|------|
+| 🐦 **Trino** | Rede social inspirada no Twitter (cadastro, feed, seguir, curtir, comentar) | Python · Django · DRF · PostgreSQL | [ver no ar](https://trino-99vv.onrender.com) |
 | 🍔 **e-food** | App de delivery de restaurantes | React · TypeScript · Redux | [ver no ar](https://e-food-five-kohl.vercel.app) |
 | 📇 **Lista de Contatos** | CRUD com gerenciamento de estado | React · Redux | [ver no ar](https://lista-de-contados-react-redux.vercel.app) |
 | ⚖️ **Calculadora de IMC** | Une nutrição e código | React | [ver no ar](https://calculadora-imc-react-td.vercel.app) |
